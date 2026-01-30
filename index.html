@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftShop - Belanja Online Tercepat</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand text-primary fw-bold" href="#">
+                <i class="bi bi-lightning-charge-fill me-2"></i>SwiftShop
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active fw-medium" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="#produk">Produk</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="#tentang">Tentang</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="#kontak">Kontak</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex align-items-center">
+                    <div class="input-group me-3 d-none d-lg-flex" style="width: 300px;">
+                        <input type="text" class="form-control" placeholder="Cari produk...">
+                        <button class="btn btn-outline-primary" type="button">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                    
+                    <button class="btn btn-outline-primary position-relative me-3" type="button" data-bs-toggle="modal" data-bs-target="#cartModal">
+                        <i class="bi bi-cart3"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                            3
+                        </span>
+                    </button>
+                    
+                    <button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#loginModal">
+                        <i class="bi bi-person me-1"></i> Login
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid p-0" style="padding-top: 76px;">
+        
+        <section id="home" class="bg-primary text-white py-5">
+            <div class="container py-5">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-5 mb-lg-0">
+                        <h1 class="display-4 fw-bold mb-4">Belanja Online #LebihCepat</h1>
+                        <p class="lead mb-4">Temukan jutaan produk dengan harga terbaik. Gratis ongkir, pengiriman cepat, dan jaminan uang kembali.</p>
+                        <div class="d-flex gap-3">
+                            <a href="#produk" class="btn btn-light btn-lg px-4 py-3 fw-bold">
+                                Belanja Sekarang <i class="bi bi-arrow-right ms-2"></i>
+                            </a>
+                            <a href="#produk" class="btn btn-outline-light btn-lg px-4 py-3 fw-bold">
+                                Lihat Produk
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="https://images.unsplash.com/photo-1607082350899-7e105aa886ae?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Online Shopping" class="img-fluid rounded-3 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5">Kenapa Pilih SwiftShop?</h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="bg-primary rounded-circle d-inline-flex align-items-center justify-content-center mb-4" style="width: 70px; height: 70px;">
+                                    <i class="bi bi-truck text-white fs-3"></i>
+                                </div>
+                                <h4 class="card-title fw-bold mb-3">Gratis Ongkir</h4>
+                                <p class="card-text text-muted">Gratis pengiriman ke seluruh Indonesia untuk order minimal Rp 300.000</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="bg-primary rounded-circle d-inline-flex align-items-center justify-content-center mb-4" style="width: 70px; height: 70px;">
+                                    <i class="bi bi-shield-check text-white fs-3"></i>
+                                </div>
+                                <h4 class="card-title fw-bold mb-3">Garansi 100%</h4>
+                                <p class="card-text text-muted">Uang kembali 100% jika barang tidak sesuai atau rusak</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body text-center p-4">
+                                <div class="bg-primary rounded-circle d-inline-flex align-items-center justify-content-center mb-4" style="width: 70px; height: 70px;">
+                                    <i class="bi bi-headset text-white fs-3"></i>
+                                </div>
+                                <h4 class="card-title fw-bold mb-3">Support 24/7</h4>
+                                <p class="card-text text-muted">Customer service siap membantu Anda kapan saja</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="produk" class="py-5 bg-white">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-center mb-5">
+                    <h2 class="fw-bold">Produk Terpopuler</h2>
+                    <a href="#" class="btn btn-link text-decoration-none fw-bold">
+                        Lihat Semua <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="position-relative">
+                                <span class="position-absolute top-0 end-0 m-3 badge rounded-pill bg-danger">DISKON 30%</span>
+                                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                     class="card-img-top" alt="Headphone" style="height: 220px; object-fit: cover;">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Headphone Wireless</h5>
+                                <p class="card-text text-muted">Noise cancelling premium, battery 30 jam</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <span class="text-danger fw-bold fs-5">Rp 899.000</span>
+                                        <del class="text-muted small">Rp 1.299.000</del>
+                                    </div>
+                                    <button class="btn btn-primary w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#productModal" 
+                                            data-bs-product-name="Headphone Wireless"
+                                            data-bs-product-price="899000"
+                                            data-bs-product-discount="30"
+                                            data-bs-product-img="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80">
+                                        <i class="bi bi-cart-plus me-2"></i> Tambah ke Keranjang
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="position-relative">
+                                <span class="position-absolute top-0 end-0 m-3 badge rounded-pill bg-success">BARU</span>
+                                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                     class="card-img-top" alt="Kamera" style="height: 220px; object-fit: cover;">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Kamera Mirrorless</h5>
+                                <p class="card-text text-muted">24MP, 4K video recording, lensa kit</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <span class="text-danger fw-bold fs-5">Rp 8.499.000</span>
+                                    </div>
+                                    <button class="btn btn-primary w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#productModal"
+                                            data-bs-product-name="Kamera Mirrorless"
+                                            data-bs-product-price="8499000"
+                                            data-bs-product-discount="0"
+                                            data-bs-product-img="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80">
+                                        <i class="bi bi-cart-plus me-2"></i> Tambah ke Keranjang
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="position-relative">
+                                <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                     class="card-img-top" alt="Smartwatch" style="height: 220px; object-fit: cover;">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Smartwatch Sport</h5>
+                                <p class="card-text text-muted">Monitor detak jantung, GPS, tahan air 50m</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <span class="text-danger fw-bold fs-5">Rp 1.299.000</span>
+                                    </div>
+                                    <button class="btn btn-primary w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#productModal"
+                                            data-bs-product-name="Smartwatch Sport"
+                                            data-bs-product-price="1299000"
+                                            data-bs-product-discount="0"
+                                            data-bs-product-img="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80">
+                                        <i class="bi bi-cart-plus me-2"></i> Tambah ke Keranjang
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="position-relative">
+                                <span class="position-absolute top-0 end-0 m-3 badge rounded-pill bg-danger">DISKON 25%</span>
+                                <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                     class="card-img-top" alt="Sepatu" style="height: 220px; object-fit: cover;">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Sepatu Running</h5>
+                                <p class="card-text text-muted">Nyaman untuk lari jarak jauh & sehari-hari</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <span class="text-danger fw-bold fs-5">Rp 649.000</span>
+                                        <del class="text-muted small">Rp 899.000</del>
+                                    </div>
+                                    <button class="btn btn-primary w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#productModal"
+                                            data-bs-product-name="Sepatu Running"
+                                            data-bs-product-price="649000"
+                                            data-bs-product-discount="25"
+                                            data-bs-product-img="https://images.unsplash.com/photo-1560769629-975ec94e6a86?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80">
+                                        <i class="bi bi-cart-plus me-2"></i> Tambah ke Keranjang
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <h2 class="fw-bold mb-5 text-center">Rekomendasi untuk Anda</h2>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="position-relative">
+                                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                     class="card-img-top" alt="Sepatu Sport" style="height: 220px; object-fit: cover;">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Sepatu Sport Premium</h5>
+                                <p class="card-text text-muted">Desain modern, nyaman untuk aktivitas</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <span class="text-danger fw-bold fs-5">Rp 799.000</span>
+                                    </div>
+                                    <button class="btn btn-primary w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#productModal"
+                                            data-bs-product-name="Sepatu Sport Premium"
+                                            data-bs-product-price="799000"
+                                            data-bs-product-discount="0"
+                                            data-bs-product-img="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80">
+                                        <i class="bi bi-cart-plus me-2"></i> Tambah ke Keranjang
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="position-relative">
+                                <span class="position-absolute top-0 end-0 m-3 badge rounded-pill bg-success">TERBARU</span>
+                                <img src="https://images.unsplash.com/photo-1600003263720-95b45a4035d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                     class="card-img-top" alt="Laptop" style="height: 220px; object-fit: cover;">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Laptop Gaming</h5>
+                                <p class="card-text text-muted">RTX 3060, Intel i7, 16GB RAM, 512GB SSD</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <span class="text-danger fw-bold fs-5">Rp 15.999.000</span>
+                                    </div>
+                                    <button class="btn btn-primary w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#productModal"
+                                            data-bs-product-name="Laptop Gaming"
+                                            data-bs-product-price="15999000"
+                                            data-bs-product-discount="0"
+                                            data-bs-product-img="https://images.unsplash.com/photo-1600003263720-95b45a4035d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80">
+                                        <i class="bi bi-cart-plus me-2"></i> Tambah ke Keranjang
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="position-relative">
+                                <span class="position-absolute top-0 end-0 m-3 badge rounded-pill bg-danger">DISKON 20%</span>
+                                <img src="https://images.unsplash.com/photo-1503602642458-232111445657?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                     class="card-img-top" alt="Kamera DSLR" style="height: 220px; object-fit: cover;">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Kamera DSLR Pro</h5>
+                                <p class="card-text text-muted">32MP, Full Frame, kit lens 18-55mm</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <span class="text-danger fw-bold fs-5">Rp 12.499.000</span>
+                                        <del class="text-muted small">Rp 15.999.000</del>
+                                    </div>
+                                    <button class="btn btn-primary w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#productModal"
+                                            data-bs-product-name="Kamera DSLR Pro"
+                                            data-bs-product-price="12499000"
+                                            data-bs-product-discount="20"
+                                            data-bs-product-img="https://images.unsplash.com/photo-1503602642458-232111445657?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80">
+                                        <i class="bi bi-cart-plus me-2"></i> Tambah ke Keranjang
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="position-relative">
+                                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                     class="card-img-top" alt="Speaker" style="height: 220px; object-fit: cover;">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title fw-bold">Speaker Bluetooth</h5>
+                                <p class="card-text text-muted">360° sound, waterproof, battery 20 jam</p>
+                                <div class="mt-auto">
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <span class="text-danger fw-bold fs-5">Rp 1.499.000</span>
+                                    </div>
+                                    <button class="btn btn-primary w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#productModal"
+                                            data-bs-product-name="Speaker Bluetooth"
+                                            data-bs-product-price="1499000"
+                                            data-bs-product-discount="0"
+                                            data-bs-product-img="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80">
+                                        <i class="bi bi-cart-plus me-2"></i> Tambah ke Keranjang
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tentang" class="py-5 bg-white">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-5 mb-lg-0">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="About SwiftShop" class="img-fluid rounded-3 shadow">
+                    </div>
+                    <div class="col-lg-6">
+                        <h2 class="fw-bold mb-4">Tentang SwiftShop</h2>
+                        <p class="lead mb-4">SwiftShop adalah platform belanja online terpercaya di Indonesia yang berkomitmen memberikan pengalaman belanja terbaik untuk pelanggan.</p>
+                        <p class="mb-4">Dengan berbagai pilihan produk dari elektronik, fashion, hingga kebutuhan sehari-hari, kami hadir untuk memudahkan hidup Anda.</p>
+                        <div class="row">
+                            <div class="col-6">
+                                <h3 class="fw-bold text-primary">500K+</h3>
+                                <p class="text-muted">Produk Tersedia</p>
+                            </div>
+                            <div class="col-6">
+                                <h3 class="fw-bold text-primary">1M+</h3>
+                                <p class="text-muted">Pelanggan Puas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="fw-bold mb-5 text-center">Hubungi Kami</h2>
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-body p-5">
+                                <form id="contactForm" action="#" method="POST" onsubmit="return submitContactForm()">
+                                    <div class="row mb-3">
+                                        <div class="col-md-6">
+                                            <label class="form-label fw-bold">Nama Lengkap</label>
+                                            <input type="text" class="form-control" placeholder="Nama lengkap Anda" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="form-label fw-bold">Email</label>
+                                            <input type="email" class="form-control" placeholder="nama@email.com" required>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label fw-bold">Subjek</label>
+                                        <input type="text" class="form-control" placeholder="Subjek pesan" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label fw-bold">Pesan</label>
+                                        <textarea class="form-control" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary btn-lg w-100">
+                                        <i class="bi bi-send me-2"></i> Kirim Pesan
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="bg-dark text-white py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 mb-4">
+                        <h4 class="fw-bold mb-3">
+                            <i class="bi bi-lightning-charge-fill me-2"></i>SwiftShop
+                        </h4>
+                        <p class="mb-4">Platform belanja online tercepat dan terpercaya di Indonesia.</p>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="text-white"><i class="bi bi-facebook fs-5"></i></a>
+                            <a href="#" class="text-white"><i class="bi bi-instagram fs-5"></i></a>
+                            <a href="#" class="text-white"><i class="bi bi-twitter fs-5"></i></a>
+                            <a href="#" class="text-white"><i class="bi bi-tiktok fs-5"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-2 col-md-4 mb-4">
+                        <h5 class="fw-bold mb-3">Tautan</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><a href="#home" class="text-white text-decoration-none">Home</a></li>
+                            <li class="mb-2"><a href="#produk" class="text-white text-decoration-none">Produk</a></li>
+                            <li class="mb-2"><a href="#tentang" class="text-white text-decoration-none">Tentang</a></li>
+                            <li><a href="#kontak" class="text-white text-decoration-none">Kontak</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-4 mb-4">
+                        <h5 class="fw-bold mb-3">Bantuan</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><a href="#" class="text-white text-decoration-none" data-bs-toggle="modal" data-bs-target="#helpModal">Cara Belanja</a></li>
+                            <li class="mb-2"><a href="#" class="text-white text-decoration-none" data-bs-toggle="modal" data-bs-target="#helpModal">Pengembalian</a></li>
+                            <li class="mb-2"><a href="#" class="text-white text-decoration-none" data-bs-toggle="modal" data-bs-target="#helpModal">FAQ</a></li>
+                            <li><a href="#" class="text-white text-decoration-none" data-bs-toggle="modal" data-bs-target="#helpModal">Syarat & Ketentuan</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-4 mb-4">
+                        <h5 class="fw-bold mb-3">Kontak</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-3">
+                                <i class="bi bi-geo-alt me-2"></i> Jakarta, Indonesia
+                            </li>
+                            <li class="mb-3">
+                                <i class="bi bi-envelope me-2"></i> info@swiftshop.id
+                            </li>
+                            <li class="mb-3">
+                                <i class="bi bi-phone me-2"></i> (021) 1234-5678
+                            </li>
+                            <li>
+                                <i class="bi bi-clock me-2"></i> Buka 24/7
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <hr class="bg-white my-4">
+                
+                <div class="text-center pt-3">
+                    <p class="mb-0">&copy; 2023 SwiftShop. All rights reserved.</p>
+                    <p class="small">Made with <i class="bi bi-heart-fill text-danger"></i> for Indonesia</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title fw-bold" id="loginModalLabel">
+                        <i class="bi bi-person-circle me-2"></i>Login ke SwiftShop
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form onsubmit="event.preventDefault(); handleLogin();">
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-bold">Email</label>
+                            <input type="email" class="form-control" id="loginEmail" placeholder="nama@email.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label fw-bold">Password</label>
+                            <input type="password" class="form-control" id="loginPassword" placeholder="Masukkan password" required>
+                        </div>
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="checkbox" id="rememberMe">
+                            <label class="form-check-label" for="rememberMe">
+                                Ingat saya
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 fw-bold">
+                            <i class="bi bi-box-arrow-in-right me-2"></i>Login
+                        </button>
+                    </form>
+                    <div class="text-center mt-3">
+                        <p class="mb-2">Atau login dengan:</p>
+                        <div class="d-flex justify-content-center gap-3">
+                            <button class="btn btn-outline-primary" onclick="socialLogin('google')">
+                                <i class="bi bi-google"></i> Google
+                            </button>
+                            <button class="btn btn-outline-primary" onclick="socialLogin('facebook')">
+                                <i class="bi bi-facebook"></i> Facebook
+                            </button>
+                        </div>
+                    </div>
+                    <div class="text-center mt-4">
+                        <p class="mb-0">Belum punya akun? 
+                            <a href="#" class="text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#registerModal" data-bs-dismiss="modal">Daftar Sekarang</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title fw-bold" id="registerModalLabel">
+                        <i class="bi bi-person-plus me-2"></i>Daftar Akun Baru
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form onsubmit="event.preventDefault(); handleRegister();">
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Nama Depan</label>
+                                <input type="text" class="form-control" id="firstName" placeholder="Nama depan" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Nama Belakang</label>
+                                <input type="text" class="form-control" id="lastName" placeholder="Nama belakang" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Email</label>
+                            <input type="email" class="form-control" id="registerEmail" placeholder="nama@email.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Password</label>
+                            <input type="password" class="form-control" id="registerPassword" placeholder="Minimal 8 karakter" required minlength="8">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Konfirmasi Password</label>
+                            <input type="password" class="form-control" id="confirmPassword" placeholder="Ulangi password" required>
+                        </div>
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                            <label class="form-check-label" for="agreeTerms">
+                                Saya setuju dengan <a href="#" class="text-primary" data-bs-toggle="modal" data-bs-target="#termsModal">Syarat & Ketentuan</a>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 fw-bold">
+                            <i class="bi bi-person-plus me-2"></i>Daftar Sekarang
+                        </button>
+                    </form>
+                    <div class="text-center mt-3">
+                        <p class="mb-0">Sudah punya akun? 
+                            <a href="#" class="text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#loginModal" data-bs-dismiss="modal">Login di sini</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title fw-bold" id="cartModalLabel">
+                        <i class="bi bi-cart3 me-2"></i>Keranjang Belanja
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Produk</th>
+                                    <th>Harga</th>
+                                    <th>Qty</th>
+                                    <th>Subtotal</th>
+                                    <th>Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="cartItems">
+                                <tr>
+                                    <td>
+                                        <div class="d-flex align-items-center">
+                                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                                                 class="rounded me-3" alt="Headphone" width="60" height="60" style="object-fit: cover;">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold">Headphone Wireless</h6>
+                                                <small class="text-muted">Noise cancelling premium</small>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="fw-bold">Rp 899.000</td>
+                                    <td>
+                                        <div class="input-group input-group-sm" style="width: 100px;">
+                                            <button class="btn btn-outline-secondary" type="button" onclick="updateQuantity(this, -1)">-</button>
+                                            <input type="text" class="form-control text-center" value="1" readonly id="qty1">
+                                            <button class="btn btn-outline-secondary" type="button" onclick="updateQuantity(this, 1)">+</button>
+                                        </div>
+                                    </td>
+                                    <td class="fw-bold text-primary">Rp <span id="subtotal1">899.000</span></td>
+                                    <td>
+                                        <button class="btn btn-sm btn-outline-danger" onclick="removeCartItem(this)">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="d-flex align-items-center">
+                                            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                                                 class="rounded me-3" alt="Smartwatch" width="60" height="60" style="object-fit: cover;">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold">Smartwatch Sport</h6>
+                                                <small class="text-muted">Monitor detak jantung</small>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="fw-bold">Rp 1.299.000</td>
+                                    <td>
+                                        <div class="input-group input-group-sm" style="width: 100px;">
+                                            <button class="btn btn-outline-secondary" type="button" onclick="updateQuantity(this, -1)">-</button>
+                                            <input type="text" class="form-control text-center" value="2" readonly id="qty2">
+                                            <button class="btn btn-outline-secondary" type="button" onclick="updateQuantity(this, 1)">+</button>
+                                        </div>
+                                    </td>
+                                    <td class="fw-bold text-primary">Rp <span id="subtotal2">2.598.000</span></td>
+                                    <td>
+                                        <button class="btn btn-sm btn-outline-danger" onclick="removeCartItem(this)">
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <div class="input-group">
+                                <input type="text" class="form-control" id="promoCode" placeholder="Kode Promo">
+                                <button class="btn btn-outline-primary" onclick="applyPromoCode()">Terapkan</button>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="bg-light p-3 rounded">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>Subtotal:</span>
+                                    <span class="fw-bold">Rp <span id="cartSubtotal">3.497.000</span></span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>Ongkir:</span>
+                                    <span class="fw-bold text-success" id="shippingCost">GRATIS</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>Diskon:</span>
+                                    <span class="fw-bold text-danger">- Rp <span id="cartDiscount">269.700</span></span>
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between">
+                                    <span class="fw-bold">Total:</span>
+                                    <span class="fw-bold fs-5 text-primary">Rp <span id="cartTotal">3.227.300</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">
+                        <i class="bi bi-arrow-left me-2"></i>Lanjut Belanja
+                    </button>
+                    <button type="button" class="btn btn-primary fw-bold" onclick="checkout()">
+                        <i class="bi bi-credit-card me-2"></i>Lanjut ke Pembayaran
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="productModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title fw-bold" id="productModalLabel">
+                        <i class="bi bi-tags me-2"></i>Detail Produk
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img id="modalProductImage" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 class="img-fluid rounded-3" alt="Product Image">
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <span class="badge bg-danger me-2" id="modalProductBadge">DISKON 30%</span>
+                                <span class="badge bg-success" id="modalProductStatus">TERLARIS</span>
+                            </div>
+                            <h3 class="fw-bold mb-3" id="modalProductTitle">Headphone Wireless</h3>
+                            <p class="text-muted mb-4" id="modalProductDesc">Noise cancelling premium, battery 30 jam, Bluetooth 5.0, comfortable fit for all-day wear.</p>
+                            
+                            <div class="mb-4">
+                                <h4 class="text-danger fw-bold mb-2" id="modalProductPrice">Rp 899.000</h4>
+                                <del class="text-muted" id="modalProductOldPrice">Rp 1.299.000</del>
+                                <p class="text-success small mt-1"><i class="bi bi-check-circle me-1"></i>Stok Tersedia: <span id="modalProductStock">15</span> unit</p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label fw-bold">Pilih Warna:</label>
+                                <div class="d-flex gap-2">
+                                    <button class="btn btn-outline-dark active" onclick="selectColor(this)">Hitam</button>
+                                    <button class="btn btn-outline-secondary" onclick="selectColor(this)">Putih</button>
+                                    <button class="btn btn-outline-danger" onclick="selectColor(this)">Merah</button>
+                                    <button class="btn btn-outline-primary" onclick="selectColor(this)">Biru</button>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label fw-bold">Jumlah:</label>
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="input-group" style="width: 150px;">
+                                        <button class="btn btn-outline-secondary" type="button" onclick="changeQuantity(-1)">-</button>
+                                        <input type="text" class="form-control text-center" value="1" readonly id="modalProductQty">
+                                        <button class="btn btn-outline-secondary" type="button" onclick="changeQuantity(1)">+</button>
+                                    </div>
+                                    <span class="text-muted">Tersisa <span id="modalProductStock2">15</span> unit</span>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex gap-3">
+                                <button class="btn btn-primary flex-grow-1 py-3 fw-bold" onclick="addToCartFromModal()">
+                                    <i class="bi bi-cart-plus me-2"></i>Tambah ke Keranjang
+                                </button>
+                                <button class="btn btn-outline-primary py-3 fw-bold" onclick="addToWishlist()">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="mt-4">
+                                <h6 class="fw-bold mb-3">Spesifikasi:</h6>
+                                <ul class="list-unstyled" id="modalProductSpecs">
+                                    <li class="mb-2"><i class="bi bi-check-circle text-primary me-2"></i>Battery: 30 jam</li>
+                                    <li class="mb-2"><i class="bi bi-check-circle text-primary me-2"></i>Bluetooth 5.0</li>
+                                    <li class="mb-2"><i class="bi bi-check-circle text-primary me-2"></i>Noise Cancelling Active</li>
+                                    <li class="mb-2"><i class="bi bi-check-circle text-primary me-2"></i>Water Resistant</li>
+                                    <li><i class="bi bi-check-circle text-primary me-2"></i>Garansi 2 Tahun</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                    <button type="button" class="btn btn-primary" onclick="addToCartFromModal()">Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="helpModal" tabindex="-1" aria-labelledby="helpModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title fw-bold" id="helpModalLabel">
+                        <i class="bi bi-question-circle me-2"></i>Bantuan SwiftShop
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <h6 class="fw-bold mb-3">Cara Belanja di SwiftShop:</h6>
+                    <ol class="mb-4">
+                        <li>Pilih produk yang ingin dibeli</li>
+                        <li>Klik "Tambah ke Keranjang"</li>
+                        <li>Periksa keranjang belanja Anda</li>
+                        <li>Lakukan pembayaran</li>
+                        <li>Tunggu pengiriman barang</li>
+                    </ol>
+                    <h6 class="fw-bold mb-3">Informasi Kontak:</h6>
+                    <p><i class="bi bi-telephone me-2"></i> Customer Service: (021) 1234-5678</p>
+                    <p><i class="bi bi-envelope me-2"></i> Email: cs@swiftshop.id</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Mengerti</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title fw-bold" id="termsModalLabel">
+                        <i class="bi bi-file-text me-2"></i>Syarat & Ketentuan
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <h6 class="fw-bold mb-3">Ketentuan Umum:</h6>
+                    <p class="mb-3">Dengan mendaftar dan menggunakan layanan SwiftShop, Anda setuju dengan semua syarat dan ketentuan yang berlaku.</p>
+                    
+                    <h6 class="fw-bold mb-3">Kebijakan Privasi:</h6>
+                    <p class="mb-3">Data pribadi Anda akan dilindungi dan tidak akan dibagikan kepada pihak ketiga tanpa persetujuan.</p>
+                    
+                    <h6 class="fw-bold mb-3">Pengembalian Barang:</h6>
+                    <p>Barang dapat dikembalikan dalam waktu 7 hari setelah penerimaan dengan kondisi barang masih segel.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Setuju</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const productModal = document.getElementById('productModal');
+        if (productModal) {
+            productModal.addEventListener('show.bs.modal', function(event) {
+                const button = event.relatedTarget;
+                const productName = button.getAttribute('data-bs-product-name');
+                const productPrice = button.getAttribute('data-bs-product-price');
+                const productDiscount = button.getAttribute('data-bs-product-discount');
+                const productImg = button.getAttribute('data-bs-product-img');
+                
+                const formattedPrice = formatPrice(productPrice);
+                
+                document.getElementById('modalProductTitle').textContent = productName;
+                document.getElementById('modalProductPrice').textContent = 'Rp ' + formattedPrice;
+                document.getElementById('modalProductImage').src = productImg;
+                
+                if (productDiscount > 0) {
+                    const originalPrice = Math.round(productPrice * 100 / (100 - productDiscount));
+                    document.getElementById('modalProductOldPrice').textContent = 'Rp ' + formatPrice(originalPrice);
+                    document.getElementById('modalProductBadge').textContent = 'DISKON ' + productDiscount + '%';
+                    document.getElementById('modalProductBadge').style.display = 'inline-block';
+                } else {
+                    document.getElementById('modalProductOldPrice').style.display = 'none';
+                    document.getElementById('modalProductBadge').style.display = 'none';
+                }
+                
+                productModal.setAttribute('data-current-product', JSON.stringify({
+                    name: productName,
+                    price: productPrice,
+                    image: productImg,
+                    discount: productDiscount
+                }));
+            });
+        }
+        
+        function formatPrice(price) {
+            return price.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+        }
+        
+        function changeQuantity(change) {
+            const qtyInput = document.getElementById('modalProductQty');
+            let currentQty = parseInt(qtyInput.value);
+            const stock = parseInt(document.getElementById('modalProductStock').textContent);
+            
+            const newQty = currentQty + change;
+            if (newQty >= 1 && newQty <= stock) {
+                qtyInput.value = newQty;
+            }
+        }
+        
+        function selectColor(button) {
+            const buttons = button.parentElement.querySelectorAll('button');
+            buttons.forEach(btn => btn.classList.remove('active', 'btn-dark'));
+            buttons.forEach(btn => btn.classList.add('btn-outline-dark', 'btn-outline-secondary', 'btn-outline-danger', 'btn-outline-primary'));
+            
+            button.classList.remove('btn-outline-dark', 'btn-outline-secondary', 'btn-outline-danger', 'btn-outline-primary');
+            button.classList.add('active', 'btn-dark');
+        }
+        
+        function addToCartFromModal() {
+            const modal = document.getElementById('productModal');
+            const productData = JSON.parse(modal.getAttribute('data-current-product'));
+            const qty = parseInt(document.getElementById('modalProductQty').value);
+            
+            alert(productData.name + ' berhasil ditambahkan ke keranjang! (Jumlah: ' + qty + ')');
+            
+            const cartBadge = document.querySelector('.navbar .badge');
+            let currentCount = parseInt(cartBadge.textContent);
+            cartBadge.textContent = currentCount + qty;
+            
+            const bsModal = bootstrap.Modal.getInstance(modal);
+            bsModal.hide();
+        }
+        
+        function addToWishlist() {
+            alert('Produk berhasil ditambahkan ke wishlist!');
+        }
+        
+        function handleLogin() {
+            const email = document.getElementById('loginEmail').value;
+            const password = document.getElementById('loginPassword').value;
+            
+            if (email && password) {
+                alert('Login berhasil! Selamat datang di SwiftShop.');
+                const modal = bootstrap.Modal.getInstance(document.getElementById('loginModal'));
+                modal.hide();
+            }
+        }
+        
+        function handleRegister() {
+            const password = document.getElementById('registerPassword').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            
+            if (password !== confirmPassword) {
+                alert('Password dan konfirmasi password tidak cocok!');
+                return;
+            }
+            
+            alert('Pendaftaran berhasil! Silakan login dengan akun Anda.');
+            const modal = bootstrap.Modal.getInstance(document.getElementById('registerModal'));
+            modal.hide();
+            
+            const loginModal = new bootstrap.Modal(document.getElementById('loginModal'));
+            loginModal.show();
+        }
+        
+        function socialLogin(provider) {
+            alert('Login dengan ' + provider + ' berhasil!');
+            const modal = bootstrap.Modal.getInstance(document.getElementById('loginModal'));
+            modal.hide();
+        }
+        
+        function updateQuantity(button, change) {
+            const inputGroup = button.closest('.input-group');
+            const qtyInput = inputGroup.querySelector('input[type="text"]');
+            let currentQty = parseInt(qtyInput.value);
+            
+            const newQty = currentQty + change;
+            if (newQty >= 1) {
+                qtyInput.value = newQty;
+                updateCartTotals();
+            }
+        }
+        
+        function removeCartItem(button) {
+            const row = button.closest('tr');
+            row.remove();
+            updateCartTotals();
+            
+            const cartBadge = document.querySelector('.navbar .badge');
+            let currentCount = parseInt(cartBadge.textContent);
+            cartBadge.textContent = Math.max(0, currentCount - 1);
+        }
+        
+        function updateCartTotals() {
+            let subtotal = 0;
+            const rows = document.querySelectorAll('#cartItems tr');
+            
+            rows.forEach((row, index) => {
+                const priceText = row.querySelector('td:nth-child(2)').textContent;
+                const price = parseInt(priceText.replace('Rp ', '').replace(/\./g, ''));
+                const qty = parseInt(row.querySelector('input[type="text"]').value);
+                const rowSubtotal = price * qty;
+                
+                row.querySelector('td:nth-child(4) span').textContent = formatPrice(rowSubtotal.toString());
+                subtotal += rowSubtotal;
+            });
+            
+            const discount = Math.round(subtotal * 0.1);
+            const total = subtotal - discount;
+            
+            document.getElementById('cartSubtotal').textContent = formatPrice(subtotal.toString());
+            document.getElementById('cartDiscount').textContent = formatPrice(discount.toString());
+            document.getElementById('cartTotal').textContent = formatPrice(total.toString());
+        }
+        
+        function applyPromoCode() {
+            const promoCode = document.getElementById('promoCode').value;
+            if (promoCode === 'SWIFT10') {
+                alert('Kode promo berhasil diterapkan! Diskon 10% diberikan.');
+            } else {
+                alert('Kode promo tidak valid!');
+            }
+        }
+        
+        function checkout() {
+            const cartModal = bootstrap.Modal.getInstance(document.getElementById('cartModal'));
+            cartModal.hide();
+            alert('Terima kasih! Anda akan diarahkan ke halaman pembayaran.');
+        }
+        
+        function submitContactForm() {
+            alert('Pesan berhasil dikirim! Kami akan menghubungi Anda dalam 1x24 jam.');
+            return false;
+        }
+        
+        updateCartTotals();
+    </script>
+</body>
+</html>
